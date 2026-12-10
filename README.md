@@ -1,11 +1,6 @@
 PS C:\Users\changashvili.mariam\Desktop\hw01-hello> node hello.js
 Hello!
-PS C:\Users\changashvili.mariam\Desktop\hw01-hello> node hello.js
-Hello!
-My Name is Mariam
-PS C:\Users\changashvili.mariam\Desktop\hw01-hello> node hello.js
-Hello!
-My Name is Mariam
+My Name is Mariam.
 By the end of the year I want to build a creative shopping website.
 PS C:\Users\changashvili.mariam\Desktop\hw01-hello> 
 
